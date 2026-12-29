@@ -1,0 +1,76 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### yml file ###
+/src/main/resources/application-prod.yml
+/src/main/resources/application-local.yml
+
+*.env
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+### Logs ###
+*.log
+logs/
+
+### Database ###
+*.db
+*.sqlite
+*.sqlite3
+
+### Database Migration ###
+src/main/resources/db/migration/*.sql
+
+### Docker volumes and data ###
+docker-composes/**/data/
+docker-composes/**/lib/
+docker-composes/**/db/
+docker-composes/**/logs/
+
+### Generated sources ###
+src/main/generated/
+
+### Backup files ###
+*.bak
+*.swp
+*.swo
+*~

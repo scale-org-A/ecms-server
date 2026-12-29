@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: ecms-server
+
+  profiles:
+    default: local # 기본 환경을 local로
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "prometheus"
